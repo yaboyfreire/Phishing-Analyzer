@@ -1,0 +1,3 @@
+eml-parser
+requests
+python-dotenv
